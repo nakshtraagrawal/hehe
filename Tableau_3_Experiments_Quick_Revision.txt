@@ -1,0 +1,77 @@
+TABLEAU PRACTICAL – QUICK REVISION
+
+GENERAL WORKFLOW 1. Click New Worksheet (+) at the bottom. 2. Drag the
+required fields to Columns, Rows, or Marks. 3. Choose the chart type
+from the Marks dropdown or Show Me. 4. Repeat for each visualization. 5.
+Click New Dashboard (+) and drag the required sheets onto it.
+
+EXPERIMENT 1 – EXPLORING AND VISUALIZING SALES DATA Dataset: Sales Data
+
+1.  BAR CHART – Total Sales by Product Category • Category -> Columns •
+    Sales -> Rows • Marks -> Bar
+
+2.  LINE CHART – Monthly Sales Trends • Order Date -> Columns; change to
+    Month (Continuous) • Sales -> Rows • Marks -> Line
+
+3.  GEOGRAPHIC MAP – Sales Distribution by Region • Right-click State ->
+    Geographic Role -> State/Province • Double-click State to create the
+    map • Sales -> Size • Sales -> Color • Region -> Tooltip
+
+4.  DUAL-AXIS CHART – Sales vs Return Rate Across Regions • Region ->
+    Columns • Sales -> Rows • Return Rate -> Rows (next to Sales) •
+    Right-click the second axis -> Dual Axis • Marks for Sales -> Bar •
+    Marks for Return Rate -> Line
+
+5.  DASHBOARD • New Dashboard -> drag all four worksheets onto it. •
+    Arrange as a 2 x 2 layout.
+
+EXPERIMENT 2 – CUSTOMER PURCHASE ANALYSIS Dataset: Customer Purchases
+
+1.  SCATTER PLOT – Customer Age vs Total Spending • Customer Age ->
+    Columns • Total Sales -> Rows • Customer ID -> Marks -> Detail •
+    Marks -> Circle
+
+2.  HEAT MAP – Product Sales by Store Location • Store Location -> Rows
+    • Product -> Columns • Marks -> Square • Total Sales -> Color •
+    Total Sales -> Size
+
+3.  DUAL-AXIS CHART – Sales vs Profit Margin Over Time • Date ->
+    Columns; change to Month (Continuous) • Total Sales -> Rows • Profit
+    Margin -> Rows (next to Total Sales) • Right-click the second axis
+    -> Dual Axis • Marks for Total Sales -> Line • Marks for Profit
+    Margin -> Line
+
+4.  TREEMAP – Total Sales by Product and Region • Select Treemap from
+    Show Me • Product -> Label • Total Sales -> Size • Region -> Color
+
+5.  DASHBOARD • New Dashboard -> drag all four worksheets onto it. •
+    Arrange as a 2 x 2 layout.
+
+EXPERIMENT 3 – ANALYSING SALES PERFORMANCE Dataset: Sales Data
+
+1.  LINE CHART – Sales Trends Over Time • Order Date -> Columns; change
+    to Month (Continuous) • Sales -> Rows • Marks -> Line
+
+2.  BAR CHART – Sales Across Regions • Region -> Columns • Sales -> Rows
+    • Marks -> Bar
+
+3.  PIE CHART – Sales Distribution Among Product Categories • Change
+    Marks dropdown to Pie • Category -> Color • Sales -> Angle • Sales
+    -> Label
+
+4.  DASHBOARD • New Dashboard -> drag all three worksheets onto it. •
+    Arrange the charts on the dashboard.
+
+QUICK REMINDER
+
+• Columns: usually the category or date field. • Rows: usually the
+numerical measure (Sales, Total Sales, etc.). • Marks: controls Color,
+Size, Label, Detail, and chart appearance. • Dual Axis: put two measures
+on Rows, then right-click the second axis -> Dual Axis. • Month: use the
+date pill dropdown -> Month (Continuous). • Dashboard: click New
+Dashboard (+), then drag worksheets onto it.
+
+FIELD NAME NOTE
+
+Use the exact field names available in your dataset. Experiment 1 and 3
+use Sales Data; Experiment 2 uses Customer Purchases.
